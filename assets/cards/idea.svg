@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 318" width="400" height="318" role="img" aria-label="Got an idea? Open an issue">
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="400" height="318" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="318" fill="#0b0618"/>
+    <circle cx="200" cy="120" r="150" fill="url(#g)"><animate attributeName="r" values="130;170;130" dur="4s" repeatCount="indefinite"/></circle>
+    <g transform="translate(200 118)" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round">
+      <circle r="42" stroke-opacity="0.5" stroke-dasharray="8 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/></circle>
+      <path d="M-16 0H16M0 -16V16" stroke="#ffffff" stroke-width="4"><animate attributeName="opacity" values="1;0.5;1" dur="2.4s" repeatCount="indefinite"/></path>
+    </g>
+    <text x="200" y="210" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="28" font-weight="700" fill="#ffffff">Got an idea?</text>
+    <text x="200" y="240" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#c4b5fd">Open an issue. Let's build it together.</text>
+    <text x="200" y="278" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="13" fill="#8b5cf6" letter-spacing="3">06 // COLLABORATE</text>
+  </g>
+  <rect x="2" y="2" width="396" height="314" rx="17" fill="none" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
