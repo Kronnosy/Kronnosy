@@ -1,177 +1,202 @@
-# Kronnosy
+<div align="center">
 
-Hi there! I'm Kronnosy, a software developer who loves building open-source economies and markets for Minecraft: Bedrock/PocketMine-MP, plus desktop tools for streamers and roleplay communities.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:6d28d9&height=220&section=header&text=KRONNOSY&fontSize=72&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=economies%20%C2%B7%20overlays%20%C2%B7%20cursed%20experiments&descSize=18&descAlignY=62&descColor=c4b5fd" width="100%" alt="Kronnosy" />
 
-## About Me
-- 💼 I design economy and market infrastructures for community servers.
-- 🖥️ I build Windows overlay and HUD tools for streamers and roleplay communities.
-- 🧠 I focus on producing clean, maintainable, well-tested code with PHP, Python, C#, and Java.
-- 🌍 I believe in open-source culture and strive to keep code as documented and accessible as possible.
-- 🛠️ I enjoy experimenting with new technologies, even cursed ones, and continuously improving my processes.
+<a href="https://github.com/Kronnosy">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+economies+for+Minecraft+Bedrock;Making+overlays+streamers+actually+want;Writing+emulators+in+Befunge+because+why+not;Clean%2C+tested%2C+documented+code" alt="Typing SVG" />
+</a>
 
-## Projects
+<br/>
 
-### 🎮 PocketMine-MP Plugins
+![PHP](https://img.shields.io/badge/PHP-4F5B93?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PocketMine-MP](https://img.shields.io/badge/PocketMine--MP-1a1a1a?style=for-the-badge&logo=minecraft&logoColor=white)
+
+</div>
+
+<br/>
+
+## ⌁ Who am I
+
+I'm **Kronnosy**, a software developer. I build open-source economy and market systems for **Minecraft: Bedrock / PocketMine-MP** community servers, Windows overlay tools for **streamers and roleplay communities**, and the occasional thing nobody asked for.
+
+```text
+> focus     : clean, maintainable, well-tested code
+> culture   : open source, documented and accessible
+> approach  : experiment with new tech, improve the process, ship it
+```
+
+<br/>
+
+## ⌁ Featured
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰️ [Kronos Veil](https://github.com/Kronnosy/kronveil)
+*"Your chat. Your screen. Invisible to stream."*
+
+Private livestream chat overlay and telemetry HUD for single-monitor streamers. Excluded from OBS and screen capture through native Windows display affinity.
+
+- Unified **Twitch · Kick · YouTube** chat
+- Mini-HUD with OBS WebSocket v5 telemetry
+- Per-game profiles, themes, emotes (Twitch + 7TV)
+- Mobile LAN companion as a touch Stream Deck
+- **140** automated tests
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Windows](https://img.shields.io/badge/Win32-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 📻 [KronComms](https://github.com/Kronnosy/KronComms)
+*Tactical glass HUD for roleplay radio codes.*
+
+Desktop overlay for FiveM, GTA RP and tactical simulation communities to keep radio codes on screen without alt-tabbing.
+
+- Live panels: emergency, traffic, status, custom
+- Keyboard-only move / resize / cycle panels
+- Global quick search, Turkish character-aware
+- CSV and XLSX import / export
+- Tray integration and multi-monitor support
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET_8-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ⌁ PocketMine-MP Plugins
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 #### 🏦 [Kronnomy](https://github.com/Kronnosy/Kronnomy)
-**Powerful economy plugin for PocketMine-MP servers**
+Lightweight, high-performance **economy** plugin with caching, SQLite, leaderboards, multi-language support and permission-based control.
 
-A lightweight, high-performance economy plugin built for stability and scalability. Features fast caching, SQLite support, and all essential commands for managing player balances, transactions, and overall economy control.
+`PHP` `SQLite`
 
-- 💰 Complete economy system with balance management
-- 💾 Built-in SQLite database (no external database required)
-- 🌍 Multi-language support
-- 📊 Top balance leaderboard
-- ⚡ High performance with caching system
-- 🔒 Permission-based access control
-
-**Tech Stack:** `PHP` · `SQLite` · `PocketMine-MP`
-
----
+</td>
+<td width="50%" valign="top">
 
 #### 🛒 [Kronshop](https://github.com/Kronnosy/Kronshop)
-**Advanced marketplace system for PocketMine-MP servers**
+Advanced **marketplace** with form UIs, categories, secure locked transactions. Works with Kronnomy and BedrockEconomy.
 
-An advanced marketplace system plugin that allows players to easily buy and sell in-game items. Features user-friendly form interfaces, category system, and secure transaction handling.
+`PHP` `FormAPI`
 
-- 🛒 Easy buy & sell with form interface
-- 💰 Kronnomy and BedrockEconomy support
-- 📊 Category system (blocks, resources, tools, armor, food, etc.)
-- 🔒 Secure transactions with lock system
-- 🌍 Multi-language support
-- ⚙️ Highly customizable settings
-
-**Tech Stack:** `PHP` · `FormAPI` · `PocketMine-MP`
-
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 #### 🌟 [Kronvel](https://github.com/Kronnosy/Kronvel)
-**Modern EXP + leveling system for PocketMine-MP servers**
+**EXP and leveling** from blocks and mob kills, rank multipliers, action bar popups, admin tools and a public `KronvelAPI`.
 
-A lightweight EXP and leveling plugin that tracks gameplay actions like block breaking and mob kills, applies rank-based multipliers, and stores player progress in SQLite. Fully customizable through config and language files.
+`PHP` `SQLite` `YAML`
 
-- 🧱 Configurable EXP sources: define EXP rewards per block and mob in YAML
-- 🎖️ Rank-based multipliers: permission-driven EXP boosts with safety clamps
-- ⚡ Real-time feedback: action bar EXP popups and animated level-up titles
-- 🛠️ Admin tools: `/kexp` command suite for adding, setting, and viewing EXP
-- 🌐 Full localization: every message customizable via `lang.yml`
-- 💾 SQLite storage: automatic and safe player level/EXP persistence
-- 🔌 Public API: easy integration for other plugins via `KronvelAPI`
-
-**Tech Stack:** `PHP` · `SQLite` · `YAML` · `PocketMine-MP`
-
----
+</td>
+<td width="50%" valign="top">
 
 #### 🛡️ [SkinGuard](https://github.com/Kronnosy/SkinGuard)
-**Skin protection plugin for PocketMine-MP servers**
+**Fair play** enforcement: blocks invalid skins and 4D skins.
 
-A plugin that ensures fair play by preventing players from using invalid skins and 4D skins, maintaining a uniform and fair gaming experience.
+`PHP`
 
-- 🚫 Invalid skin protection
-- 🛡️ 4D skin blocker
-- ⚖️ Fair play enforcement
-
-**Tech Stack:** `PHP` · `PocketMine-MP`
-
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 #### 📢 [DynamicMOTD](https://github.com/Kronnosy/DynamicMOTD)
-**Dynamic server MOTD plugin for PocketMine-MP servers**
+Cycles the server **MOTD** on a timer with color codes and placeholders like `{ONLINE_PLAYERS}`.
 
-Keeps your server's Message of the Day fresh by cycling through a configurable list of messages at a set interval.
+`PHP` `YAML`
 
-- 🔄 Automatic MOTD cycling
-- 🎨 Color codes and placeholders: `{ONLINE_PLAYERS}`, `{MAX_PLAYERS}`, `{VERSION}`
-- ⏱️ Configurable update interval
+</td>
+<td width="50%" valign="top">
 
-**Tech Stack:** `PHP` · `PocketMine-MP`
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-### 🖥️ Desktop & Streaming Tools
+## ⌁ Experiments and Other
 
-#### 🛰️ [Kronos Veil](https://github.com/Kronnosy/kronveil)
-**Private, capture-protected chat overlay and telemetry HUD for single-monitor streamers**
-
-*"Your chat. Your screen. Invisible to stream."* A lightweight livestream chat overlay that renders on top of borderless-fullscreen games while being excluded from OBS and screen capture through native Windows display affinity APIs.
-
-- 🙈 OBS capture exclusion with a built-in capture test mode
-- 💬 Unified Twitch, Kick, and YouTube chat with smart filters (bot commands, duplicate spam)
-- 🧩 Edit/Locked modes, optional click-through, global hotkey recovery, and system tray control
-- 🎨 One-click broadcast themes with live preview, emote and badge rendering (Twitch and 7TV)
-- 📊 Mini-HUD for stream status, bitrate health, and dropped frames via OBS WebSocket v5
-- 🎯 Per-game auto-switching profiles and a stream events deck with live goal bar
-- 📱 Mobile LAN web companion that works as a touch Stream Deck
-- ✅ 140 automated tests
-
-**Tech Stack:** `Python` · `PySide6` · `Win32 API` · `OBS WebSocket` · `pytest` · `PyInstaller`
-
----
-
-#### 📻 [KronComms (Kronnosy CommsHUD)](https://github.com/Kronnosy/KronComms)
-**Windows overlay HUD for roleplay radio codes**
-
-A modern, tactical glass desktop overlay for FiveM, GTA RP, and tactical simulation communities to monitor radio codes, categories, and quick references directly on screen.
-
-- 🪟 Live HUD panels for emergency, traffic, status, and custom radio codes
-- ⌨️ In-game keyboard navigation to move, resize, and cycle panels without losing game focus
-- 🔎 Global quick code search (`Ctrl + Shift + F`) with Turkish character-aware matching
-- 🗂️ Table editor with CSV and Excel (XLSX) import/export
-- 🖥️ System tray integration and multi-monitor support
-
-**Tech Stack:** `C#` · `.NET 8` · `WPF` · `xUnit` · `GitHub Actions`
-
----
-
-### 🧪 Experiments
+<table>
+<tr>
+<td width="50%" valign="top">
 
 #### 🕹️ [befunge8](https://github.com/Kronnosy/befunge8)
-**A CHIP-8 emulator whose machine semantics are written entirely in Befunge-93**
+A **CHIP-8 emulator written entirely in Befunge-93**. Fetch, decode, branch, timers, input and XOR drawing all live in the 80x25 playfield. Matches reference diagnostic ROMs pixel for pixel.
 
-Fetching, decoding, branching, timers, keyboard mapping, and XOR drawing all live inside the 80x25 Befunge playfield. Python only transports bytes and handles OS integration. *Boredom-Driven Development.*
+*Boredom-Driven Development.*
 
-- ✅ Matches reference screenshots of independent CHIP-8 diagnostic ROMs pixel for pixel
-- 🧰 Annotated Befunge source with a custom macro assembler
-- ⚡ Optional optimized runtime for CPython and PyPy
+`Befunge-93` `Python`
 
-**Tech Stack:** `Befunge-93` · `Python`
+</td>
+<td width="50%" valign="top">
 
----
+#### 🌐 [kronnosy.com](https://github.com/Kronnosy/kronnosy.com)
+My personal cyber-noir biolink site.
 
-### 🧰 Other
+`React` `Tailwind CSS`
 
-- 📦 [rtcast-components](https://github.com/Kronnosy/rtcast-components): binary component archives for RTCast installers, distributed through GitHub Releases.
-- 🌐 [kronnosy.com](https://github.com/Kronnosy/kronnosy.com): my personal cyber-noir biolink site, built with `React` and `Tailwind CSS`.
+#### 📦 [rtcast-components](https://github.com/Kronnosy/rtcast-components)
+Binary component archives for RTCast installers, distributed through GitHub Releases.
 
-## Technologies & Tools
+</td>
+</tr>
+</table>
 
-### Languages
-`PHP` · `Python` · `C#` · `Java` · `JavaScript` · `Befunge-93` · `YAML` · `JSON`
+<br/>
 
-### Frameworks & Platforms
-`PocketMine-MP` · `Minecraft: Bedrock` · `FormAPI` · `.NET 8` · `WPF` · `PySide6` · `React` · `Tailwind CSS`
+## ⌁ Toolbox
 
-### Tools & Services
-`Git` · `GitHub Actions` · `Composer` · `Node.js` · `SQLite` · `pytest` · `xUnit` · `PyInstaller`
+<div align="center">
 
-## Stats
+<img src="https://skillicons.dev/icons?i=php,python,cs,java,js,react,tailwind,dotnet,qt,sqlite,nodejs,git,githubactions&theme=dark&perline=13" alt="Tech stack" />
 
-![Kronnosy GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kronnosy&show_icons=true&theme=github_dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kronnosy&layout=compact&theme=github_dark&hide_border=true)
+<sub>Also: Befunge-93 · YAML · JSON · Composer · FormAPI · pytest · xUnit · PyInstaller</sub>
 
-## Let's Collaborate!
+</div>
 
-- 🧩 I'd love to hear your ideas on open-source plugins, in-game economy systems, and community tools.
-- 🤝 Contributions, suggestions, and feedback are always welcome!
-- 📫 You can reach me through GitHub Issues or discussions on my repositories.
+<br/>
 
-## Connect With Me
+## ⌁ Stats
 
-- 💻 [GitHub](https://github.com/Kronnosy)
-- 📦 Check out my [repositories](https://github.com/Kronnosy?tab=repositories)
+<div align="center">
 
----
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kronnosy&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kronnosy&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
-Thanks for visiting! 🎮
+</div>
+
+<br/>
+
+## ⌁ Let's collaborate
+
+Ideas for open-source plugins, in-game economy systems or community tools are always welcome. Open an issue or start a discussion on any of my repositories.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Kronnosy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kronnosy)
+[![Repositories](https://img.shields.io/badge/Repositories-6d28d9?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Kronnosy?tab=repositories)
+
+<br/>
 
 *"Building tools that make gaming communities thrive."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:000000&height=120&section=footer" width="100%" alt="" />
+
+</div>
