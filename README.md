@@ -8,12 +8,14 @@
 [![Repositories](https://img.shields.io/badge/Repositories-View_all-6d28d9?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Kronnosy?tab=repositories)
 [![Website](https://img.shields.io/badge/Website-kronnosy.com-0d0820?style=for-the-badge&logo=googlechrome&logoColor=a78bfa)](https://github.com/Kronnosy/kronnosy.com)
 
-</div>
-
 <br/>
 
-<div align="center">
-  <img src="assets/about.svg" width="100%" alt="whoami: kronnosy, software developer" />
+<img src="assets/about.svg" width="100%" alt="whoami: kronnosy, software developer" />
+
+<br/><br/>
+
+<img src="assets/strip.svg" width="100%" alt="5 PocketMine plugins, 2 desktop overlays, 140 tests, 1 CHIP-8 emulator in Befunge-93" />
+
 </div>
 
 <br/>
@@ -22,44 +24,8 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🛰️ [Kronos Veil](https://github.com/Kronnosy/kronveil)
-> *"Your chat. Your screen. Invisible to stream."*
-
-Private livestream chat overlay and telemetry HUD for single-monitor streamers. Excluded from OBS and screen capture through native Windows display affinity.
-
-- 💬 Unified **Twitch · Kick · YouTube** chat with smart filters
-- 📊 Mini-HUD with OBS WebSocket v5 telemetry
-- 🎯 Per-game profiles, 1-click themes, Twitch + 7TV emotes
-- 📱 Mobile LAN companion as a touch Stream Deck
-- ✅ **140** automated tests
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Win32](https://img.shields.io/badge/Win32-0078D6?style=flat-square&logo=windows&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 📻 [KronComms](https://github.com/Kronnosy/KronComms)
-> *Tactical glass HUD for roleplay radio codes.*
-
-Desktop overlay for FiveM, GTA RP and tactical simulation communities, so radio codes stay on screen without alt-tabbing.
-
-- 🪟 Live panels: emergency, traffic, status, custom
-- ⌨️ Keyboard-only move, resize and cycle
-- 🔎 Global quick search, Turkish character-aware
-- 🗂️ CSV and XLSX import / export
-- 🖥️ Tray integration and multi-monitor support
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET_8-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-0078D6?style=flat-square&logo=windows&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/Kronnosy/kronveil"><img src="assets/cards/kronveil.svg" width="100%" alt="Kronos Veil" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Kronnosy/KronComms"><img src="assets/cards/kroncomms.svg" width="100%" alt="KronComms" /></a></td>
 </tr>
 </table>
 
@@ -69,54 +35,14 @@ Desktop overlay for FiveM, GTA RP and tactical simulation communities, so radio 
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-#### 🏦 [Kronnomy](https://github.com/Kronnosy/Kronnomy)
-**Economy.** Fast caching, SQLite, balance leaderboard, multi-language and permission-based control.
-
-![PHP](https://img.shields.io/badge/PHP-4F5B93?style=flat-square&logo=php&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</td>
-<td width="33%" valign="top">
-
-#### 🛒 [Kronshop](https://github.com/Kronnosy/Kronshop)
-**Marketplace.** Form UIs, categories, locked secure transactions. Works with Kronnomy and BedrockEconomy.
-
-![PHP](https://img.shields.io/badge/PHP-4F5B93?style=flat-square&logo=php&logoColor=white)
-![FormAPI](https://img.shields.io/badge/FormAPI-6d28d9?style=flat-square)
-
-</td>
-<td width="33%" valign="top">
-
-#### 🌟 [Kronvel](https://github.com/Kronnosy/Kronvel)
-**EXP and leveling.** Block and mob EXP, rank multipliers, action bar popups and a public `KronvelAPI`.
-
-![PHP](https://img.shields.io/badge/PHP-4F5B93?style=flat-square&logo=php&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/Kronnomy"><img src="assets/cards/kronnomy.svg" width="100%" alt="Kronnomy" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/Kronshop"><img src="assets/cards/kronshop.svg" width="100%" alt="Kronshop" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/Kronvel"><img src="assets/cards/kronvel.svg" width="100%" alt="Kronvel" /></a></td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-
-#### 🛡️ [SkinGuard](https://github.com/Kronnosy/SkinGuard)
-**Fair play.** Blocks invalid skins and 4D skins.
-
-![PHP](https://img.shields.io/badge/PHP-4F5B93?style=flat-square&logo=php&logoColor=white)
-
-</td>
-<td width="33%" valign="top">
-
-#### 📢 [DynamicMOTD](https://github.com/Kronnosy/DynamicMOTD)
-**Live MOTD.** Cycles messages on a timer with colors and `{ONLINE_PLAYERS}` style placeholders.
-
-![PHP](https://img.shields.io/badge/PHP-4F5B93?style=flat-square&logo=php&logoColor=white)
-
-</td>
-<td width="33%" valign="top">
-
-</td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/SkinGuard"><img src="assets/cards/skinguard.svg" width="100%" alt="SkinGuard" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/DynamicMOTD"><img src="assets/cards/dynamicmotd.svg" width="100%" alt="DynamicMOTD" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy?tab=repositories"><img src="assets/cards/idea.svg" width="100%" alt="Got an idea? Open an issue" /></a></td>
 </tr>
 </table>
 
@@ -126,29 +52,9 @@ Desktop overlay for FiveM, GTA RP and tactical simulation communities, so radio 
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-#### 🕹️ [befunge8](https://github.com/Kronnosy/befunge8)
-A **CHIP-8 emulator written entirely in Befunge-93**. Fetch, decode, branch, timers, input and XOR drawing all live in the 80x25 playfield. Matches reference diagnostic ROMs pixel for pixel.
-
-*Boredom-Driven Development.*
-
-![Befunge-93](https://img.shields.io/badge/Befunge--93-1a1a1a?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 [kronnosy.com](https://github.com/Kronnosy/kronnosy.com)
-My personal cyber-noir biolink site.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-#### 📦 [rtcast-components](https://github.com/Kronnosy/rtcast-components)
-Binary component archives for RTCast installers, distributed through GitHub Releases.
-
-</td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/befunge8"><img src="assets/cards/befunge8.svg" width="100%" alt="befunge8" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/kronnosy.com"><img src="assets/cards/kronnosy-com.svg" width="100%" alt="kronnosy.com" /></a></td>
+<td width="33%" valign="top"><a href="https://github.com/Kronnosy/rtcast-components"><img src="assets/cards/rtcast-components.svg" width="100%" alt="rtcast-components" /></a></td>
 </tr>
 </table>
 
@@ -156,13 +62,7 @@ Binary component archives for RTCast installers, distributed through GitHub Rele
 
 <img src="assets/section-toolbox.svg" width="100%" alt="04 // TOOLBOX" />
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,python,cs,java,js,react,tailwind,dotnet,qt,sqlite,nodejs,git,githubactions&theme=dark&perline=13" alt="Tech stack" />
-
-<sub>Also: Befunge-93 · YAML · JSON · Composer · FormAPI · pytest · xUnit · PyInstaller</sub>
-
-</div>
+<img src="assets/toolbox.svg" width="100%" alt="Languages, platforms, frameworks and tools I use" />
 
 <br/>
 
@@ -172,6 +72,14 @@ Binary component archives for RTCast installers, distributed through GitHub Rele
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kronnosy&show_icons=true&theme=radical&hide_border=true&bg_color=0d0820&border_radius=12" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kronnosy&layout=compact&theme=radical&hide_border=true&bg_color=0d0820&border_radius=12" alt="Top languages" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kronnosy/Kronnosy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kronnosy/Kronnosy/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kronnosy/Kronnosy/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
