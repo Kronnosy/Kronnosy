@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="Project stats">
+  <g transform="translate(2 2)">
+    <rect width="238" height="124" rx="14" fill="#0b0618" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="14" width="210" height="4" rx="2" fill="#a78bfa" fill-opacity="0.9"/>
+    <text x="22" y="62" font-family="'Courier New', Courier, monospace" font-size="50" font-weight="700" fill="#ffffff">5</text>
+    <text x="22" y="86" font-family="'Courier New', Courier, monospace" font-size="12" fill="#a78bfa" letter-spacing="2">POCKETMINE</text>
+    <text x="22" y="102" font-family="'Courier New', Courier, monospace" font-size="12" fill="#ddd6fe" letter-spacing="2">PLUGINS</text>
+    <rect x="22" y="110" width="194" height="3" rx="1.5" fill="#a78bfa" fill-opacity="0.18"/>
+    <rect x="22" y="110" width="0" height="3" rx="1.5" fill="#a78bfa"><animate attributeName="width" values="0;194;194;0" keyTimes="0;0.4;0.85;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(254 2)">
+    <rect width="238" height="124" rx="14" fill="#0b0618" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="14" width="210" height="4" rx="2" fill="#22d3ee" fill-opacity="0.9"/>
+    <text x="22" y="62" font-family="'Courier New', Courier, monospace" font-size="50" font-weight="700" fill="#ffffff">2</text>
+    <text x="22" y="86" font-family="'Courier New', Courier, monospace" font-size="12" fill="#22d3ee" letter-spacing="2">DESKTOP</text>
+    <text x="22" y="102" font-family="'Courier New', Courier, monospace" font-size="12" fill="#ddd6fe" letter-spacing="2">OVERLAYS</text>
+    <rect x="22" y="110" width="194" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.18"/>
+    <rect x="22" y="110" width="0" height="3" rx="1.5" fill="#22d3ee"><animate attributeName="width" values="0;194;194;0" keyTimes="0;0.4;0.85;1" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(506 2)">
+    <rect width="238" height="124" rx="14" fill="#0b0618" stroke="#34d399" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="14" width="210" height="4" rx="2" fill="#34d399" fill-opacity="0.9"/>
+    <text x="22" y="62" font-family="'Courier New', Courier, monospace" font-size="50" font-weight="700" fill="#ffffff">140</text>
+    <text x="22" y="86" font-family="'Courier New', Courier, monospace" font-size="12" fill="#34d399" letter-spacing="2">TESTS IN</text>
+    <text x="22" y="102" font-family="'Courier New', Courier, monospace" font-size="12" fill="#ddd6fe" letter-spacing="2">KRONOS VEIL</text>
+    <rect x="22" y="110" width="194" height="3" rx="1.5" fill="#34d399" fill-opacity="0.18"/>
+    <rect x="22" y="110" width="0" height="3" rx="1.5" fill="#34d399"><animate attributeName="width" values="0;194;194;0" keyTimes="0;0.4;0.85;1" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(758 2)">
+    <rect width="238" height="124" rx="14" fill="#0b0618" stroke="#e879f9" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="14" width="210" height="4" rx="2" fill="#e879f9" fill-opacity="0.9"/>
+    <text x="22" y="62" font-family="'Courier New', Courier, monospace" font-size="50" font-weight="700" fill="#ffffff">1</text>
+    <text x="22" y="86" font-family="'Courier New', Courier, monospace" font-size="12" fill="#e879f9" letter-spacing="2">CHIP-8 EMULATOR</text>
+    <text x="22" y="102" font-family="'Courier New', Courier, monospace" font-size="12" fill="#ddd6fe" letter-spacing="2">IN BEFUNGE-93</text>
+    <rect x="22" y="110" width="194" height="3" rx="1.5" fill="#e879f9" fill-opacity="0.18"/>
+    <rect x="22" y="110" width="0" height="3" rx="1.5" fill="#e879f9"><animate attributeName="width" values="0;194;194;0" keyTimes="0;0.4;0.85;1" dur="6s" begin="1.2000000000000002s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
